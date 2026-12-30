@@ -1,1 +1,1 @@
-# website
+A small silly website which is going to be just for the funsies, it will feature just some stuff I like.
